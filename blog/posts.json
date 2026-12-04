@@ -26,5 +26,93 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.38
+  },
+  {
+    "keyword": "prescription glasses for round faces with narrow bridge",
+    "title": "Prescription Glasses for Round Faces with Narrow Bridge",
+    "description": "Find prescription glasses for round faces with narrow bridge: buying criteria, fit tips, mistakes to avoid, and where to shop online.",
+    "file": "prescription-glasses-for-round-faces-with-narrow-bridge.html",
+    "date": "2026-10-30",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.64,
+    "risk_level": "high",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.77
+  },
+  {
+    "keyword": "Buying glasses online complete guide: prescriptions, frames, lenses and fit",
+    "title": "Buying Glasses Online Complete Guide: What to Know",
+    "description": "Buying glasses online complete guide covering prescriptions, frames, lenses, and fit, with a decision framework and common mistakes to avoid.",
+    "file": "buying-glasses-online-complete-guide-prescriptions-frames-lenses-and-fit.html",
+    "date": "2026-10-31",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.97,
+    "risk_level": "high",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.66
+  },
+  {
+    "keyword": "best blue light glasses under $30",
+    "title": "Best Blue Light Glasses Under $30 for Screen Users",
+    "description": "Compare the best blue light glasses under $30 for work, gaming, and daily screen use, with frame styles, fit tips, and buying guidance from LensLoop.",
+    "file": "best-blue-light-glasses-under-30.html",
+    "date": "2026-11-04",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.41
+  },
+  {
+    "keyword": "prescription glasses that fit small head sizes online",
+    "title": "Prescription Glasses That Fit Small Head Sizes Online",
+    "description": "Struggling with slipping frames? Learn how to find prescription glasses that fit small head sizes online, from key measurements to common fit mistakes.",
+    "file": "prescription-glasses-that-fit-small-head-sizes-online.html",
+    "date": "2026-11-06",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.57,
+    "risk_level": "high",
+    "requires_human_review": true,
+    "google_quality_passed": false,
+    "eeat_score": 92,
+    "seo_aeo_score": 8.96
+  },
+  {
+    "keyword": "how to read your glasses prescription",
+    "title": "How to Read Your Glasses Prescription: Full Guide",
+    "description": "Learn how to read your glasses prescription, including OD, OS, SPH, CYL, AXIS, ADD and PD, before ordering frames or lenses online.",
+    "file": "how-to-read-your-glasses-prescription.html",
+    "date": "2026-11-12",
+    "archetype": "how_to",
+    "archetype_confidence": 0.83,
+    "risk_level": "high",
+    "requires_human_review": true,
+    "google_quality_passed": false,
+    "eeat_score": 92,
+    "seo_aeo_score": 8.36
+  },
+  {
+    "keyword": "glasses for night driving",
+    "title": "Glasses for Night Driving: What Actually Helps With Glare",
+    "description": "Do night driving glasses work? Why yellow lenses don't help, and how anti-reflective coating and an updated prescription cut headlight glare.",
+    "file": "glasses-for-night-driving-glare.html",
+    "date": "2026-11-19"
+  },
+  {
+    "keyword": "best sunglasses for women",
+    "title": "Best Sunglasses for Women: Cyber Monday 2026 Amazon Picks",
+    "description": "Cyber Monday 2026 guide to the best sunglasses for women from Amazon best sellers: aviator, cat-eye, round and oversized frames, plus UV400 and polarized tips.",
+    "file": "best-sunglasses-for-women-cyber-monday.html",
+    "date": "2026-11-30",
+    "archetype": "best_products",
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 10.0
   }
 ]
