@@ -128,5 +128,19 @@
     "google_quality_passed": false,
     "eeat_score": 100,
     "seo_aeo_score": 8.36
+  },
+  {
+    "keyword": "can I order frame glasses without prescription",
+    "title": "Can I Order Frame Glasses Without Prescription? Guide",
+    "description": "Can I order frame glasses without prescription? Learn what frames-only orders mean, how to check fit, and what to verify before you buy online.",
+    "file": "can-i-order-frame-glasses-without-prescription.html",
+    "date": "2026-12-06",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.57,
+    "risk_level": "high",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.97
   }
 ]
