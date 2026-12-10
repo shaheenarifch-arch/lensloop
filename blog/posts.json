@@ -142,5 +142,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 8.97
+  },
+  {
+    "keyword": "best polarized sunglasses under $50",
+    "title": "Best Polarized Sunglasses Under $50 for Every Use",
+    "description": "Compare polarized sunglasses under $50 by use case, from wayfarers to prescription clip-ons, with sizing tips, trade-offs and key buying checks.",
+    "file": "best-polarized-sunglasses-under-50.html",
+    "date": "2026-12-10",
+    "archetype": "best_products",
+    "archetype_confidence": 0.92,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.41
   }
 ]
