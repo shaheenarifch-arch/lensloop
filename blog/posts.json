@@ -156,5 +156,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.41
+  },
+  {
+    "keyword": "how to choose frame glasses for everyday wear",
+    "title": "How to Choose Frame Glasses for Everyday Wear: Guide",
+    "description": "How to choose frame glasses for everyday wear: size, shape, color, material and prescription checks, with frame examples from Eydology and Dima Eyewear.",
+    "file": "how-to-choose-frame-glasses-for-everyday-wear.html",
+    "date": "2026-12-13",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.83,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.71
   }
 ]
