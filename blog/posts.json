@@ -170,5 +170,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.71
+  },
+  {
+    "keyword": "best glasses frames for wide faces",
+    "title": "Best Glasses Frames for Wide Faces: Online Buyer Guide",
+    "description": "Best glasses frames for wide faces: how to match frame width, bridge and temples, plus cat-eye and retro options from Dima, Eydology and Abracadabra NYC.",
+    "file": "best-glasses-frames-for-wide-faces.html",
+    "date": "2026-12-21",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 10.0
   }
 ]
