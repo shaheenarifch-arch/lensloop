@@ -116,6 +116,9 @@ section:has(>#quick-answer) h2,.guide-body section:has(>#quick-answer)>h2:first-
 .guide-body.simple{grid-template-columns:minmax(0,740px);justify-content:start}.guide-body.simple>*{grid-column:1}
 
 /* All guides */
+.posts img[src*="/shop/files/"],.posts img[src*=product_spec]{object-fit:contain;padding:6px 14px}
+.posts img[src*=pexels]{object-position:50% 12%}
+.callout .btn{white-space:normal;padding-top:10px;padding-bottom:10px;line-height:1.25}
 .pg main .posts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:48px 28px}
 .posts li{margin:0!important}
 .posts img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:var(--wash);margin-bottom:14px}

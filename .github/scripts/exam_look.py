@@ -8,7 +8,7 @@ The header and footer are copied from index.html.
 import pathlib
 import re
 
-V = "20261230a"
+V = "20261230b"
 MARK = "/assets/css/pages.css"
 SKIP = re.compile(r"^(index\.html|google[0-9a-f]+\.html)$")
 CHAMBELLI = re.compile(r'<div class="chambelli-store"[^>]*>.*?</div>|<script[^>]*chambelli\.getservices\.ai/widget\.js[^>]*></script>', re.S)
@@ -16,6 +16,16 @@ PHOTO = re.compile(r'<figure class="hero-image".*?</figure>', re.S)
 SIZE = ('<div class="size" role="group" aria-label="Text size" hidden><span>Text size</span>'
         '<button type="button" aria-label="Normal text">E</button><button type="button" aria-label="Large text">E</button>'
         '<button type="button" aria-label="Largest text">E</button></div>')
+
+
+# Photos for older guides that have none of their own (used only in the guides list).
+SPARE = {
+    "affordable-prescription-glasses-guide": "https://cdn.fytoo.com/images/product_spec/746850-01-1.png",
+    "choose-lens-add-ons-without-overspending": "https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&amp;fit=crop&amp;w=800&amp;h=420&amp;q=70",
+    "how-to-check-glasses-frame-fit": "https://eydology.com/cdn/shop/files/Eydology_Krista_Black_Rectangle_Glasses_1_640x640.webp?v=1788923175",
+    "prescription-sunglasses-lens-options": "https://images.pexels.com/photos/5891808/pexels-photo-5891808.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800",
+    "what-smart-glasses-are-good-for": "https://eydology.com/cdn/shop/files/RX-_-png_640x640.webp?v=1777456171",
+}
 
 
 def cut(s, a, b):
@@ -52,10 +62,11 @@ def posts(body):
         page = pathlib.Path("blog/%s.html" % slug)
         pic = PHOTO.search(page.read_text(encoding="utf-8")) if page.exists() else None
         pic = re.search(r'<img[^>]*?src="([^"]+)"', pic.group(0)) if pic else None
+        pic = pic.group(1) if pic else SPARE.get(slug)
         if not pic:
             return m.group(0)
         return '<li><a class="ph" href="%s" tabindex="-1" aria-hidden="true"><img src="%s" alt="%s" width="600" height="315" loading="lazy" decoding="async"></a><a href="%s">' % (
-            m.group(1), pic.group(1), slug.replace("-", " "), m.group(1))
+            m.group(1), pic, slug.replace("-", " "), m.group(1))
     new = re.sub(r'<li><a href="([^"]+)">', photo, ul).replace("<ul>", '<ul class="posts">', 1)
     new = re.sub(r"</a><br\s*/?>", "</a>", new)
     j = body.rindex("<h2", 0, i + 1)
