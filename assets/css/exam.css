@@ -29,7 +29,7 @@ nav.primary a:hover{text-decoration:underline;text-decoration-thickness:2px}
 
 /* The exam room */
 .exam{display:grid;grid-template-columns:minmax(440px,5fr) 7fr;min-height:min(820px,calc(100vh - 68px))}
-.card{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:36px 36px 40px}
+.card{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:36px 36px 40px;min-width:0;overflow:hidden}
 .card h1{font-family:var(--opt);font-weight:400;text-transform:uppercase;line-height:1}
 .card h1 span{display:block}
 .l1{font-size:clamp(88px,9.6vw,150px);letter-spacing:.14em;margin-right:-.14em}
@@ -49,9 +49,9 @@ nav.primary a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .ready .near{--m1:radial-gradient(ellipse calc(var(--w)*.163) calc(var(--w)*.15) at calc(var(--gx) + var(--w)*.2647) calc(var(--gy) + var(--w)*.162),#000 98.5%,#0000);--m2:radial-gradient(ellipse calc(var(--w)*.163) calc(var(--w)*.15) at calc(var(--gx) + var(--w)*.7353) calc(var(--gy) + var(--w)*.162),#000 98.5%,#0000);-webkit-mask-image:var(--m1),var(--m2);mask-image:var(--m1),var(--m2)}
 .sc[data-l=sun] .far{filter:blur(13px) brightness(1.45) contrast(.8)}
 .sc[data-l=sun] .near{filter:brightness(.82) contrast(1.18) saturate(1.35)}
-.sc[data-l=night] .far{filter:blur(15px) brightness(1.9)}
+.sc[data-l=night] .far{filter:blur(15px) brightness(1.35)}
 .sc[data-l=screens] .near{filter:sepia(.28) saturate(1.1)}
-.specs{position:absolute;left:0;top:0;width:var(--w);transform:translate(var(--gx),var(--gy));pointer-events:none;max-width:none;clip-path:inset(0 0 32.4% 0);filter:drop-shadow(0 14px 14px rgba(0,0,0,.35));opacity:0}
+.specs{position:absolute;left:0;top:0;width:var(--w);transform:translate(var(--gx),var(--gy));pointer-events:none;max-width:none;clip-path:inset(0 0 32.4% 0);-webkit-mask:radial-gradient(ellipse 4% 5% at 23.3% 57%,#0000 96%,#000),radial-gradient(ellipse 4% 5% at 76.7% 57%,#0000 96%,#000);-webkit-mask-composite:source-in;mask:radial-gradient(ellipse 4% 5% at 23.3% 57%,#0000 96%,#000) intersect,radial-gradient(ellipse 4% 5% at 76.7% 57%,#0000 96%,#000);opacity:0}
 .ready .specs{opacity:1}
 .grab{position:absolute;left:0;top:0;width:var(--w);height:calc(var(--w)*.33);transform:translate(var(--gx),var(--gy));background:none;border:0;padding:0;cursor:none;border-radius:40px}
 .panel{position:absolute;left:0;right:0;bottom:0;background:#fff;color:var(--ink);border-top:2px solid var(--ink);cursor:auto}
@@ -184,7 +184,7 @@ footer a:hover{text-decoration:underline!important}
  nav.primary.open{display:flex}
  nav.primary a{padding:12px 0;font-size:19px}
  .exam{grid-template-columns:1fr;min-height:0}
- .card{padding:30px 20px 34px}
+ .card{padding:22px 20px 28px}
  .l1{font-size:min(25vw,150px)}.l2{font-size:min(9.6vw,62px);margin-top:14px}.l3{font-size:min(7.2vw,45px);margin-top:12px}.l4{font-size:min(4.9vw,30px);margin-top:12px}.l5{font-size:min(4.1vw,22px);margin-top:10px}
  .scene{min-height:640px}
  .guides .g,footer .f{grid-template-columns:1fr 1fr}
