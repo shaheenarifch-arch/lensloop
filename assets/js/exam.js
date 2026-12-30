@@ -64,7 +64,7 @@
   function start(focus) {
     q = all.slice().sort(function () { return Math.random() - .5; }); look = 1; cur = [q.pop(), q.pop()];
     box.classList.remove('done');
-    box.innerHTML = [1, 2].map(function (n) { return '<button type="button" aria-label="Choose frame ' + n + '"><i aria-hidden="true">' + n + '</i><img width="640" height="640" alt=""><span></span></button>'; }).join('');
+    box.innerHTML = [1, 2].map(function (n) { return '<button type="button" aria-label="Choose frame ' + n + '"><i aria-hidden="true">' + n + '</i><img width="640" height="640" alt="Glasses frame"><span></span></button>'; }).join('');
     box.querySelectorAll('button').forEach(function (b, k) { b.addEventListener('click', function () { pick(k); }); });
     draw(); if (focus) box.querySelector('button').focus();
   }

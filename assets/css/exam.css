@@ -28,13 +28,13 @@ nav.primary a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .nav-toggle{display:none;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font:700 16px Atkinson,sans-serif}
 
 /* The exam room */
-.exam{display:grid;grid-template-columns:minmax(440px,5fr) 7fr;min-height:min(820px,calc(100vh - 68px))}
+.exam{display:grid;grid-template-columns:minmax(500px,1fr) 1.12fr;min-height:min(820px,calc(100vh - 68px))}
 .card{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:36px 36px 40px;min-width:0;overflow:hidden}
 .card h1{font-family:var(--opt);font-weight:400;text-transform:uppercase;line-height:1}
 .card h1 span{display:block}
-.l1{font-size:clamp(88px,9.6vw,150px);letter-spacing:.14em;margin-right:-.14em}
-.l2{font-size:clamp(38px,4vw,62px);letter-spacing:.12em;margin:22px -.12em 0 0}
-.l3{font-size:clamp(28px,2.9vw,45px);letter-spacing:.14em;margin:20px -.14em 0 0}
+.l1{font-size:clamp(60px,5.75vw,100px);letter-spacing:.05em;margin-right:-.05em}
+.l2{font-size:clamp(39px,3.75vw,64px);letter-spacing:.1em;margin:26px -.1em 0 0}
+.l3{font-size:clamp(28px,2.7vw,45px);letter-spacing:.14em;margin:20px -.14em 0 0}
 .l4{font-size:clamp(20px,1.85vw,29px);letter-spacing:.14em;margin:18px -.14em 0 0}
 .l5{font-size:clamp(17px,1.4vw,21px);letter-spacing:.3em;margin:16px -.3em 0 0}
 .card .sub{max-width:46ch;margin:28px auto 0;color:var(--soft);font-weight:400;font-size:17px;line-height:1.55}
@@ -185,7 +185,7 @@ footer a:hover{text-decoration:underline!important}
  nav.primary a{padding:12px 0;font-size:19px}
  .exam{grid-template-columns:1fr;min-height:0}
  .card{padding:22px 20px 28px}
- .l1{font-size:min(25vw,150px)}.l2{font-size:min(9.6vw,62px);margin-top:14px}.l3{font-size:min(7.2vw,45px);margin-top:12px}.l4{font-size:min(4.9vw,30px);margin-top:12px}.l5{font-size:min(4.1vw,22px);margin-top:10px}
+ .l1{font-size:min(12.2vw,100px)}.l2{font-size:min(8.8vw,64px);margin-top:16px}.l3{font-size:min(6.6vw,45px);margin-top:12px}.l4{font-size:min(4.9vw,30px);margin-top:12px}.l5{font-size:min(4.1vw,22px);margin-top:10px}
  .scene{min-height:640px}
  .guides .g,footer .f{grid-template-columns:1fr 1fr}
  .ll-prev{left:4px}.ll-next{right:4px}
