@@ -1,0 +1,3 @@
+Optician Sans, by ANTI Hamar and Fabio Duarte Martins: SIL Open Font License 1.1. https://github.com/anewtypeofinterference/Optician-Sans
+Atkinson Hyperlegible Next, by the Braille Institute: SIL Open Font License 1.1. https://fontsource.org/fonts/atkinson-hyperlegible-next
+License text: https://openfontlicense.org
