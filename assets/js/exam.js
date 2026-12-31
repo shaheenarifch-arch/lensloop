@@ -34,14 +34,14 @@
       if (d) { e.preventDefault(); to(tx + d[0], ty + d[1]); }
     });
     var btns = [].slice.call(sc.querySelectorAll('.lenses button'));
-    var say = sc.querySelector('.say p'), link = sc.querySelector('.say a'), cred = sc.querySelector('.credit');
+    var say = sc.querySelector('.say p'), link = sc.querySelector('.say a');
     var load = function (s) { s.querySelectorAll('img[data-src]').forEach(function (i) { i.src = i.dataset.src; i.removeAttribute('data-src'); }); };
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
         var s = sc.querySelector('.sc[data-l=' + b.dataset.l + ']'); load(s);
         sc.querySelectorAll('.sc').forEach(function (o) { o.classList.toggle('on', o === s); });
         btns.forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
-        say.textContent = b.dataset.say; link.textContent = b.dataset.link; link.href = b.dataset.href; cred.textContent = b.dataset.by;
+        say.textContent = b.dataset.say; link.textContent = b.dataset.link; link.href = b.dataset.href;
       });
       b.addEventListener('pointerenter', function () { load(sc.querySelector('.sc[data-l=' + b.dataset.l + ']')); });
     });
