@@ -184,5 +184,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "how to adjust glasses frames at home",
+    "title": "How to Adjust Glasses Frames at Home: Step-by-Step Guide",
+    "description": "Learn how to adjust glasses frames at home with safe, gradual steps for nose pads, temples and frame alignment, plus when to visit an optician instead.",
+    "file": "how-to-adjust-glasses-frames-at-home.html",
+    "date": "2027-01-01",
+    "archetype": "how_to",
+    "archetype_confidence": 0.73,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.7
   }
 ]
